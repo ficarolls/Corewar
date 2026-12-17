@@ -9,7 +9,7 @@ This inspired A. K. Dewdney to coin the idea for Core War.
 The idea was simple. You compete by designing viruses to overtake a computer. You win by protecting your own program and overwriting your opponent's programs. This is all happening on a virtual computer. Think, a simple computer within your computer.
 
 This is what is looks like:
-![Visualizer](https://raw.githubusercontent.com/wiki/fica99/Corewar/img/original_visualizer.png)
+![Visualizer](https://raw.githubusercontent.com/wiki/ficarolls/Corewar/img/original_visualizer.png)
 
 Let’s focus on the high-level game dynamics:
 * The game board, the memory of our virtual computer. It’s represented in a 64 X 64 grid of bytes.
@@ -42,7 +42,7 @@ There are more nuances to the game that I don’t cover. The best way to learn a
 Open your terminal and make it full-screen, copy paste the below, and hit enter.
 
 ```console
-git clone git@github.com:fica99/Corewar.git
+git clone git@github.com:ficarolls/Corewar.git
 cd Corewar
 make
 ```

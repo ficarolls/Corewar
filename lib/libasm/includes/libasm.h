@@ -40,7 +40,7 @@
 /*
 ** Operations arguments according to the operations table
 ** The renewed one in 3.Assembler:
-** https://github.com/fica99/Corewar/wiki
+** https://github.com/ficarolls/Corewar/wiki
 */
 
 # define ARG_1_ALL 0b0000000111
@@ -152,7 +152,7 @@ typedef enum			e_asm_type_conv
 /*
 ** Operations according to the operations table
 ** The renewed one in 3.Assembler:
-** https://github.com/fica99/Corewar/wiki
+** https://github.com/ficarolls/Corewar/wiki
 */
 
 typedef struct			s_asm_oper
